@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Math</title>
+    <style>
+        body {
+            background-color: #ffffff;
+            background-attachment: fixed;
+            margin: 10px;
+            padding: 30px;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(251, 249, 249, 0.1);
+            
+        }
+        h1, h2, h3 {
+            color: #333333;
+            font-family: Arial, sans-serif;
+        }
+        
+        input {
+            margin-bottom: 20px;
+            background-color: rgb(208, 208, 251);
+            margin: 5px;
+            color: white;
+            padding: 5px;
+            border-radius: 5px;
+            border: none;
+            width: 150px;
+            font-size: 16px;
+
+        }
+        button {
+            background-color: rgb(229, 10, 189);
+            color: rgb(255, 255, 255);
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        #result {
+            background-color: rgb(46, 203, 203);
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+    </style>
+</head>
+<body>
+
+<h3>JavaScript Math Object Examples</h3>
+
+<form>
+    Enter first number: <input type="text" id="num1"><br><br>
+    Enter second number: <input type="text" id="num2"><br><br>
+    Enter third number: <input type="text" id="num3"><br><br>
+
+    <button type="button" onclick="calculate()">Calculate</button>
+</form>
+
+<div id="result"></div>
+
+<script>
+
+function calculate() {
+
+    var x = document.getElementById("num1").value;
+    var y = document.getElementById("num2").value;
+    var z = document.getElementById("num3").value;
+
+    var total = Number(x) + Number(y) + Number(z);
+    var avg = total / 3;
+
+    document.getElementById("result").innerHTML =
+        "Total = " + total + "<br>" +
+        "Average = " + avg;
+}
+
+</script>
+
+</body>
+</html>
